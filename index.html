@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajil Victor — Graphic Designer | Portfolio</title>
+  <meta name="description" content="Ajil Victor is a Graphic Designer specializing in brand identity, UI/UX, print media, and environmental graphics. Available for global opportunities.">
+  <meta name="keywords" content="Graphic Designer, Brand Identity, UI/UX Design, Print Design, Logo Design, Environmental Graphics, Portfolio">
+  <meta property="og:title" content="Ajil Victor — Graphic Designer">
+  <meta property="og:description" content="Crafting impactful brand experiences. Available for global opportunities.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>🎨</text></svg>">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">AV</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Available for Global Opportunities
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient">Ajil Victor</span>
+      </h1>
+      <p class="hero-subtitle">
+        Graphic Designer crafting impactful brand experiences through
+        <span class="gradient typing-text">Brand Identity Design</span>
+      </p>
+      <div class="hero-actions">
+        <a href="#work" class="btn-primary">View My Work ↓</a>
+        <a href="#contact" class="btn-secondary">Get In Touch →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-number" data-count="5" data-suffix="+">0</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="200" data-suffix="+">0</div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="10" data-suffix="+">0</div>
+          <div class="stat-label">Brands Created</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="3" data-suffix="">0</div>
+          <div class="stat-label">Companies</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap reveal">
+          <img src="images/ajil-victor.png" alt="Ajil Victor - Graphic Designer">
+          <div class="about-image-badge">
+            <span class="dot"></span>
+            <span>Open to Work · Available Globally</span>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p class="section-label">About Me</p>
+          <h2 class="section-title">Designing Stories That<br><span class="gradient">Move People</span></h2>
+          <p>I'm a passionate Graphic Designer with over 5 years of experience transforming ideas into compelling visual narratives. From brand identities to large-scale environmental graphics, I bring a strategic eye and creative flair to every project.</p>
+          <p>My journey spans working with industry leaders like <strong>GEODIS</strong> and <strong>Cognizant</strong>, where I honed my skills in corporate branding, digital campaigns, and print production. I hold a <strong>M.Sc in Visual Communication</strong> from SRM Institute of Science & Technology.</p>
+          <p>I'm excited to collaborate with forward-thinking brands and agencies — ready to innovate, create, and make an impact.</p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon">🎨</div>
+              <div class="highlight-title">Brand Strategy</div>
+              <div class="highlight-desc">End-to-end identity systems</div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">📱</div>
+              <div class="highlight-title">Digital Design</div>
+              <div class="highlight-desc">UI/UX & social campaigns</div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🖨️</div>
+              <div class="highlight-title">Print Production</div>
+              <div class="highlight-desc">Press-ready deliverables</div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🏢</div>
+              <div class="highlight-title">Spatial Design</div>
+              <div class="highlight-desc">Environmental graphics</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK ===== -->
+  <section id="work">
+    <div class="container">
+      <p class="section-label reveal">Featured Work</p>
+      <h2 class="section-title reveal">Selected <span class="gradient">Projects</span></h2>
+      <p class="section-desc reveal">A curated selection of brand identities, campaigns, and design systems that showcase my range and craft.</p>
+
+      <div class="projects-filter reveal">
+        <button class="filter-btn active" data-filter="all">All Work</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="digital">Digital</button>
+        <button class="filter-btn" data-filter="print">Print</button>
+        <button class="filter-btn" data-filter="environmental">Environmental</button>
+        <button class="filter-btn" data-filter="concept">Concept</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: T-Cheerzz -->
+        <div class="project-card reveal" data-category="branding" data-modal="tcheerzz">
+          <a href="https://www.behance.net/gallery/230503043/T-Cheerzz-BRAND-IDENTITY" target="_blank" class="project-link" aria-label="View on Behance">↗</a>
+          <div class="project-image-wrap">
+            <img src="https://mir-s3-cdn-cf.behance.net/projects/404/05fb5a230503043.Y3JvcCwxNzY1LDEzODEsMjIyLDEyODU.png" alt="T-Cheerzz Brand Identity" class="project-image" loading="lazy">
+            <div class="project-overlay"><span>View Process ↓</span></div>
+          </div>
+          <div class="project-info">
+            <p class="project-category">Brand Identity</p>
+            <h3 class="project-title">T-Cheerzz — Complete Brand System</h3>
+            <p class="project-desc">Full brand identity including logo, packaging, business cards, and mobile app UI for a premium tea brand.</p>
+            <div class="project-tags">
+              <span class="project-tag">Logo</span>
+              <span class="project-tag">Packaging</span>
+              <span class="project-tag">App UI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Eternal Connections -->
+        <div class="project-card reveal" data-category="branding" data-modal="eternal">
+          <a href="https://www.behance.net/gallery/232743369/Eternal-Connections-Branding" target="_blank" class="project-link" aria-label="View on Behance">↗</a>
+          <div class="project-image-wrap">
+            <img src="https://mir-s3-cdn-cf.behance.net/projects/404/89485f232743369.Y3JvcCwxNDk3LDExNzEsMzg5LDEwMw.png" alt="Eternal Connections Branding" class="project-image" loading="lazy">
+            <div class="project-overlay"><span>View Process ↓</span></div>
+          </div>
+          <div class="project-info">
+            <p class="project-category">Brand Identity</p>
+            <h3 class="project-title">Eternal Connections — Brand Identity</h3>
+            <p class="project-desc">Elegant brand identity for a lifestyle brand conveying timeless bonds through refined typography and symbolism.</p>
+            <div class="project-tags">
+              <span class="project-tag">Logo</span>
+              <span class="project-tag">Identity</span>
+              <span class="project-tag">Illustrator</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Bliss Branding -->
+        <div class="project-card reveal" data-category="branding" data-modal="bliss">
+          <a href="https://www.behance.net/gallery/232748839/Bliss-Branding" target="_blank" class="project-link" aria-label="View on Behance">↗</a>
+          <div class="project-image-wrap">
+            <img src="https://mir-s3-cdn-cf.behance.net/projects/max_808/1bbbc1232748839.Y3JvcCw5ODMsNzY5LDE0MjEsMjc5.jpg" alt="Bliss Branding" class="project-image" loading="lazy">
+            <div class="project-overlay"><span>View Process ↓</span></div>
+          </div>
+          <div class="project-info">
+            <p class="project-category">Brand Identity</p>
+            <h3 class="project-title">Bliss — Wellness Brand Identity</h3>
+            <p class="project-desc">Soft, calming brand identity for a wellness brand using organic forms, a gentle palette, and expressive typography.</p>
+            <div class="project-tags">
+              <span class="project-tag">Logo</span>
+              <span class="project-tag">Wellness</span>
+              <span class="project-tag">Branding</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Fahrenheit Branding -->
+        <div class="project-card reveal" data-category="branding" data-modal="fahrenheit">
+          <a href="https://www.behance.net/gallery/232746451/Fahrenheit-Branding" target="_blank" class="project-link" aria-label="View on Behance">↗</a>
+          <div class="project-image-wrap">
+            <img src="https://mir-s3-cdn-cf.behance.net/projects/404/e37a8f232746451.Y3JvcCw5NjMsNzUzLDE0MjgsMjc0.jpg" alt="Fahrenheit Branding" class="project-image" loading="lazy">
+            <div class="project-overlay"><span>View Process ↓</span></div>
+          </div>
+          <div class="project-info">
+            <p class="project-category">Brand Identity</p>
+            <h3 class="project-title">Fahrenheit — Bold Brand Identity</h3>
+            <p class="project-desc">High-energy brand identity with strong typographic presence and a vibrant, heat-inspired visual language.</p>
+            <div class="project-tags">
+              <span class="project-tag">Logo</span>
+              <span class="project-tag">Typography</span>
+              <span class="project-tag">Branding</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Aura Branding -->
+        <div class="project-card reveal" data-category="branding" data-modal="aura">
+          <a href="https://www.behance.net/gallery/232744743/Aura-Branding" target="_blank" class="project-link" aria-label="View on Behance">↗</a>
+          <div class="project-image-wrap">
+            <img src="https://mir-s3-cdn-cf.behance.net/projects/404/bc1544232744743.Y3JvcCwxMDcxLDgzNywxMzcwLDI0MQ.jpg" alt="Aura Branding" class="project-image" loading="lazy">
+            <div class="project-overlay"><span>View Process ↓</span></div>
+          </div>
+          <div class="project-info">
+            <p class="project-category">Brand Identity</p>
+            <h3 class="project-title">Aura — Premium Brand Identity</h3>
+            <p class="project-desc">Refined and aspirational identity built around an ethereal glow concept, communicating prestige and calm energy.</p>
+            <div class="project-tags">
+              <span class="project-tag">Logo</span>
+              <span class="project-tag">Premium</span>
+              <span class="project-tag">Identity</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: PMAC Stall -->
+        <div class="project-card reveal" data-category="environmental" data-modal="pmac">
+          <a href="https://www.behance.net/gallery/232753007/PMAC-Stall-Branding" target="_blank" class="project-link" aria-label="View on Behance">↗</a>
+          <div class="project-image-wrap">
+            <img src="https://mir-s3-cdn-cf.behance.net/projects/404/2dc899232753007.Y3JvcCwxNDE4LDExMDksMCww.jpg" alt="PMAC Stall Branding" class="project-image" loading="lazy">
+            <div class="project-overlay"><span>View Process ↓</span></div>
+          </div>
+          <div class="project-info">
+            <p class="project-category">Environmental Design</p>
+            <h3 class="project-title">PMAC — Exhibition Stall Branding</h3>
+            <p class="project-desc">Corporate trade show booth design with large-format graphics, banners, and spatial branding elements.</p>
+            <div class="project-tags">
+              <span class="project-tag">Exhibition</span>
+              <span class="project-tag">Large Format</span>
+              <span class="project-tag">Spatial</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 7: Vision 1000 -->
+        <div class="project-card reveal" data-category="environmental" data-modal="vision1000">
+          <a href="https://www.behance.net/gallery/232749121/Vision-1000-Event-Branding" target="_blank" class="project-link" aria-label="View on Behance">↗</a>
+          <div class="project-image-wrap">
+            <img src="https://mir-s3-cdn-cf.behance.net/project_modules/hd/142342232749121.68a30aef60924.png" alt="Vision 1000 Event Branding" class="project-image" loading="lazy">
+            <div class="project-overlay"><span>View Process ↓</span></div>
+          </div>
+          <div class="project-info">
+            <p class="project-category">Event Branding</p>
+            <h3 class="project-title">Vision 1000 — Conference Identity</h3>
+            <p class="project-desc">Complete event identity including stage backdrop, programs, badges, signage, and promotional materials.</p>
+            <div class="project-tags">
+              <span class="project-tag">Event</span>
+              <span class="project-tag">Signage</span>
+              <span class="project-tag">Identity</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 8: TVS Wall Design -->
+        <div class="project-card reveal" data-category="environmental" data-modal="tvs">
+          <a href="https://www.behance.net/gallery/232742771/TVS-wall-Design" target="_blank" class="project-link" aria-label="View on Behance">↗</a>
+          <div class="project-image-wrap">
+            <img src="https://mir-s3-cdn-cf.behance.net/projects/404/1f6d07232742771.Y3JvcCw4NjMxLDY3NTEsMjEzNiww.jpg" alt="TVS Wall Design" class="project-image" loading="lazy">
+            <div class="project-overlay"><span>View Process ↓</span></div>
+          </div>
+          <div class="project-info">
+            <p class="project-category">Environmental Design</p>
+            <h3 class="project-title">TVS — Corporate Wall Graphics</h3>
+            <p class="project-desc">Large-scale interior wall mural and environmental branding for TVS Motor Company's corporate office.</p>
+            <div class="project-tags">
+              <span class="project-tag">Wall Art</span>
+              <span class="project-tag">Interior</span>
+              <span class="project-tag">Large Format</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 9: Lay's OG -->
+        <div class="project-card reveal" data-category="concept" data-modal="laysog">
+          <div class="project-image-wrap">
+            <img src="images/lays-og-branding.png" alt="Lay's OG Concept Branding" class="project-image" loading="lazy">
+            <div class="project-overlay"><span>View Process ↓</span></div>
+          </div>
+          <div class="project-info">
+            <p class="project-category">Concept Branding</p>
+            <h3 class="project-title">Lay's OG — The All-in-One Flavor Experience</h3>
+            <p class="project-desc">Speculative packaging and campaign concept exploring a multi-flavor fusion pack — from packaging design to lifestyle ad creatives.</p>
+            <div class="project-tags">
+              <span class="project-tag">Packaging</span>
+              <span class="project-tag">Campaign</span>
+              <span class="project-tag">Concept</span>
+              <span class="project-tag">Photoshop</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <div class="container">
+      <p class="section-label reveal">Capabilities</p>
+      <h2 class="section-title reveal">Skills & <span class="gradient">Expertise</span></h2>
+      <p class="section-desc reveal">A versatile toolkit spanning creative design, industry-standard software, and professional workflow management.</p>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-icon">🎨</div>
+          <h3>Design & Multimedia</h3>
+          <ul class="skill-list">
+            <li>Branding & Identity Design</li>
+            <li>UI/UX for Digital Learning</li>
+            <li>Social Media & Marketing Graphics</li>
+            <li>Digital & E-learning Design</li>
+            <li>Logo Design</li>
+            <li>Image Editing & Photography</li>
+            <li>Packaging Design</li>
+            <li>Environmental Graphics</li>
+          </ul>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">💻</div>
+          <h3>Software Proficiency</h3>
+          <ul class="skill-list">
+            <li>Adobe Photoshop</li>
+            <li>Adobe Illustrator</li>
+            <li>Adobe Premiere Pro</li>
+            <li>Adobe InDesign</li>
+            <li>Storyline 360</li>
+            <li>Vyond</li>
+            <li>Figma</li>
+          </ul>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">📋</div>
+          <h3>Workflow & Management</h3>
+          <ul class="skill-list">
+            <li>Project & Deadline Management</li>
+            <li>Monday.com (Project Tracking)</li>
+            <li>Cross-Functional Collaboration</li>
+            <li>Print Production</li>
+            <li>Brand Consulting</li>
+          </ul>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">🌐</div>
+          <h3>Languages</h3>
+          <ul class="skill-list">
+            <li>English (Fluent)</li>
+            <li>Malayalam (Fluent)</li>
+            <li>Hindi (Fluent)</li>
+            <li>Tamil (Fluent)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience">
+    <div class="container">
+      <p class="section-label reveal">Journey</p>
+      <h2 class="section-title reveal">Experience & <span class="gradient">Education</span></h2>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <p class="timeline-date">Jan 2026 — Present</p>
+          <div class="timeline-content">
+            <h3>UI/UX Designer, Graphic Designer</h3>
+            <p class="company">GEODIS IT US - Americas</p>
+            <ul>
+              <li>Spearheaded design and delivery of 25+ high-impact marketing assets per month in a fast-paced corporate logistics environment</li>
+              <li>Produced social media campaigns, website banners, digital signage, and optimized email layout templates</li>
+              <li>Designed print-ready commercial materials — flyers, news ads, and event collateral — adhering to global brand guidelines</li>
+              <li>Collaborated with cross-functional teams via Monday.com to manage creative workflows and elevate B2B communications</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <p class="timeline-date">Oct 2022 — Jan 2026</p>
+          <div class="timeline-content">
+            <h3>Associate</h3>
+            <p class="company">Cognizant</p>
+            <ul>
+              <li>Designed and developed interactive e-learning courses using Storyline 360 and Vyond, improving learner engagement</li>
+              <li>Created branding and marketing assets for corporate clients, ensuring consistency across digital platforms</li>
+              <li>Optimized design workflows by implementing reusable templates and asset libraries</li>
+              <li>Enhanced UI/UX for digital learning materials, improving user experience and accessibility</li>
+              <li>Managed multiple design projects simultaneously, delivering high-quality content within strict deadlines</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <p class="timeline-date">Oct 2021 — Sep 2022</p>
+          <div class="timeline-content">
+            <h3>Graphic Designer</h3>
+            <p class="company">Srushti Connect</p>
+            <ul>
+              <li>Designed branding and marketing materials for clients like TVS Motors, Shriram Chits, and TVS Emerald</li>
+              <li>Developed large-scale wall graphics and corporate event designs, enhancing brand presence</li>
+              <li>Created social media creatives, brochures, and advertisements, driving audience engagement</li>
+              <li>Led logo design and brand identity projects, delivering impactful visual solutions</li>
+              <li>Managed packaging, vehicle branding, and exhibition booth designs</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <p class="timeline-date">Apr 2020 — Apr 2022</p>
+          <div class="timeline-content">
+            <h3>M.Sc Visual Communication</h3>
+            <p class="company">SRM Institute of Science & Technology</p>
+            <p>Specialized in visual storytelling, design thinking, and multimedia production. Graduated with distinction.</p>
+            <span class="education-badge">🎓 Master's Degree</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container">
+      <p class="section-label reveal">Get in Touch</p>
+      <h2 class="section-title reveal">Let's <span class="gradient">Work Together</span></h2>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Have a project in mind?</h3>
+          <p>Whether you're looking for a full-time designer, need help with a branding project, or want to discuss creative opportunities — I'd love to hear from you.</p>
+          <div class="contact-links">
+            <a href="mailto:ajil.victor.2@gmail.com" class="contact-link">
+              <span class="icon-circle">✉️</span>
+              Ajil.Victor.2@gmail.com
+            </a>
+            <a href="tel:+919080133902" class="contact-link">
+              <span class="icon-circle">📞</span>
+              +91 908 013 3902
+            </a>
+            <a href="https://www.behance.net/ajilvictor" target="_blank" class="contact-link">
+              <span class="icon-circle">🅱️</span>
+              behance.net/ajilvictor
+            </a>
+            <a href="https://www.linkedin.com/in/ajilvictor/" target="_blank" class="contact-link">
+              <span class="icon-circle">🔗</span>
+              linkedin.com/in/ajilvictor
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" placeholder="Subject">
+          </div>
+          <div class="form-group">
+            <textarea id="message" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%; justify-content:center;">
+            Send Message →
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-social">
+        <a href="https://www.behance.net/ajilvictor" target="_blank" aria-label="Behance">Bē</a>
+        <a href="https://www.linkedin.com/in/ajilvictor/" target="_blank" aria-label="LinkedIn">in</a>
+        <a href="mailto:ajil.victor.2@gmail.com" aria-label="Email">✉</a>
+        <a href="tel:+919080133902" aria-label="Phone">📞</a>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2026 Ajil Victor. Designed with ❤️</p>
+    </div>
+  </footer>
+
+  <!-- ===== PROJECT MODAL ===== -->
+  <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-label="Project details">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-panel" id="modalPanel">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+
+  <!-- ===== IMAGE LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" aria-label="Close">✕</button>
+    <img src="" alt="Full size" class="lightbox-img" id="lightboxImg">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
